@@ -23,3 +23,6 @@ _mongo_data/
 Thumbs.db
 .vscode/
 .idea/
+
+# Script chạy demo cục bộ
+_chay_demo.bat
