@@ -1,6 +1,6 @@
 # EduClass – Hệ thống Lớp học Trực tuyến (MERN Stack)
 
-Tiểu luận cuối kỳ môn **Lập trình Web (MERN Stack)** – Sinh viên: **Trần Hoài Nam** – MSSV **1822040472** – Trường Đại học Công nghệ Đồng Nai (DNTU).
+Tiểu luận cuối kỳ môn **Lập trình Web (MERN Stack)** – Sinh viên: **Trần Hoài Nam** – MSSV **1822040472** – Lớp **22DTH2** – GVHD: **Trần Sơn Hải** – Trường Đại học Công nghệ Đồng Nai (DNTU).
 
 Nền tảng học tập trực tuyến cho phép **giảng viên** tạo khóa học, đăng tài liệu (PDF, video, bài đọc), giao bài tập và chấm điểm; **sinh viên** ghi danh, học, theo dõi tiến độ, nộp bài và xem điểm; **quản trị viên** quản lý người dùng (khóa/mở khóa), danh mục và toàn bộ khóa học.
 
