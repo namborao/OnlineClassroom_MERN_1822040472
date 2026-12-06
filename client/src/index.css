@@ -1,0 +1,32 @@
+:root {
+  --bs-primary: #4f46e5;
+  --bs-primary-rgb: 79, 70, 229;
+  --bs-link-color: #4f46e5;
+  --bs-link-hover-color: #3730a3;
+  --bs-body-bg: #f6f7fb;
+}
+body { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif; }
+.btn-primary { --bs-btn-bg: #4f46e5; --bs-btn-border-color: #4f46e5; --bs-btn-hover-bg: #4338ca; --bs-btn-hover-border-color: #4338ca; --bs-btn-active-bg: #3730a3; }
+.btn-outline-primary { --bs-btn-color: #4f46e5; --bs-btn-border-color: #4f46e5; --bs-btn-hover-bg: #4f46e5; --bs-btn-hover-border-color: #4f46e5; }
+.text-primary { color: #4f46e5 !important; }
+.bg-primary { background-color: #4f46e5 !important; }
+.nav-pills .nav-link.active { background-color: #4f46e5; }
+.navbar-brand { font-weight: 700; letter-spacing: .3px; }
+.hero {
+  background: linear-gradient(120deg, #4f46e5 0%, #7c3aed 60%, #db2777 100%);
+  color: #fff; border-radius: 1rem;
+}
+.card { border: 0; box-shadow: 0 1px 3px rgba(16,24,40,.08), 0 1px 2px rgba(16,24,40,.04); border-radius: .85rem; }
+.course-card { transition: transform .15s, box-shadow .15s; }
+.course-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(16,24,40,.12); }
+.course-thumb {
+  height: 120px; border-radius: .85rem .85rem 0 0; display: flex; align-items: center; justify-content: center;
+  font-size: 2.6rem; color: rgba(255,255,255,.92);
+}
+.auth-wrap { min-height: calc(100vh - 56px); display: flex; align-items: center; }
+.stat { border-left: 4px solid #4f46e5; }
+.table > :not(caption) > * > * { padding: .65rem .75rem; }
+.material-item .icon { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; }
+.reading { white-space: pre-wrap; background: #f8fafc; border-left: 3px solid #4f46e5; }
+.modal-backdrop-custom { position: fixed; inset: 0; background: rgba(15,23,42,.5); z-index: 1050; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.modal-panel { width: 100%; max-width: 560px; max-height: 90vh; overflow: auto; }
