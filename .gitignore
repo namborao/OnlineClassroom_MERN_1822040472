@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Biến môi trường
+.env
+.env.*
+!.env.example
+
+# Build & log
+dist/
+build/
+*.log
+
+# File người dùng upload (giữ lại thư mục)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Dữ liệu MongoDB cục bộ
+_mongo_data/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
